@@ -20,7 +20,7 @@ Updated annually. The newest full year is 2024.
 
 - **A sudden drop can be a change in counting.** Sweden went from 12 beds per 1,000 people in 1991 to 7 in 1992, when about 31,000 long-term beds moved from hospitals to the municipalities and privately financed beds left the count. Compare years only where `series` is the same.
 - **Not every jump is marked.** Montenegro's count falls by two-fifths in 1990 with no explanation.
-- **Countries count differently.** Denmark's acute beds include rehabilitation and long-term beds, Türkiye's include long-term beds, Sweden's may miss some private ones and Serbia leaves private hospitals out. Bulgaria changed its categories in 2016. The `status` column shows Eurostat's flags.
+- **Countries count differently.** Denmark's acute beds include rehabilitation and long-term beds, Türkiye's include long-term beds and Cyprus counts all its non-psychiatric beds as acute. Sweden's may miss some private beds and leave out beds for older patients, which it files under rehabilitation. Serbia leaves private hospitals out. Bulgaria changed its categories in 2016. The `status` column shows Eurostat's flags.
 - **Fewer beds need not mean worse care.** [Shorter stays and same-day treatment](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Healthcare_resource_statistics_-_beds) reduce the number needed.
 - **Years covered differ.** Iceland stops in 2023, North Macedonia in 2021 and Albania in 2013. Eurostat's table has no UK figures.
 

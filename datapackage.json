@@ -1,7 +1,7 @@
 {
   "name": "europe-hospital-beds",
   "title": "Hospital Beds by Country in Europe",
-  "description": "Sweden has 1.3 acute hospital beds for every 1,000 people, the fewest in the EU. Germany has 4.7 and Bulgaria, at the top, 6.7. Hospital beds in 37 European countries each year, in number and per person, by kind of bed, going back to 1960 for some.",
+  "description": "Sweden has 1.3 acute hospital beds for every 1,000 people, the fewest in the EU, just below the Netherlands. Germany has 4.7 and Bulgaria, at the top, 6.7. Hospital beds in 37 European countries each year, in number and per person, by kind of bed, going back to 1960 for some.",
   "keywords": [
     "hospital beds by country",
     "hospital beds per 1,000 people",
@@ -78,7 +78,7 @@
     {
       "name": "by-country",
       "title": "Bulgaria has five times as many acute hospital beds per person as Sweden",
-      "description": "Beds for treating illness and injury, leaving out psychiatric, rehabilitation and long-term beds, in the 34 countries with 2024 figures. The EU average is 3.3 per 1,000 people. Sweden is lowest in the EU, just below the Netherlands; Liechtenstein is not a member.",
+      "description": "Beds for treating illness and injury, leaving out psychiatric, rehabilitation and long-term beds, in the 34 countries with 2024 figures (Denmark, Türkiye and Cyprus cannot separate them all). The EU average is 3.3 per 1,000 people. Sweden is lowest in the EU, just below the Netherlands; Liechtenstein is not a member.",
       "resources": [
         "hospital-beds-by-kind"
       ],
